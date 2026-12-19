@@ -5,7 +5,7 @@
   "license": "0BSD",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/meddleware-org/chain-payments-kit.git"
+    "url": "git+https://github.com/meddleware-hq/chain-payments-kit.git"
   },
   "type": "module",
   "sideEffects": [

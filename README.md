@@ -1,6 +1,6 @@
 # @meddleware/chain-payments-kit
 
-A Vue checkout for [Chain Payments](https://github.com/meddleware-org/chain-payments-service): exact crypto prices, paid
+A Vue checkout for [Chain Payments](https://github.com/meddleware-hq/chain-payments-service): exact crypto prices, paid
 from the buyer's own wallet, followed to on-chain confirmation.
 
 ```vue
