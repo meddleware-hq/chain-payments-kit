@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/chain-payments-kit",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "description": "Vue checkout for Chain Payments: shows the exact price, builds the payment through the chain modules, follows it to confirmation.",
   "license": "0BSD",
   "repository": {
@@ -45,16 +45,16 @@
     "shots": "SHOTS=1 playwright test"
   },
   "peerDependencies": {
-    "@meddleware/chain-payments-client": "^0.0.4",
-    "@meddleware/design-tokens": "^0.1.18",
-    "@meddleware/ui": "^0.1.51",
+    "@meddleware/chain-payments-client": "^0.0.5",
+    "@meddleware/design-tokens": "^0.1.19",
+    "@meddleware/ui": "^0.1.52",
     "vue": "^3.5.0"
   },
   "devDependencies": {
-    "@meddleware/chain-payments-client": "0.0.4",
-    "@meddleware/design-tokens": "^0.1.18",
-    "@meddleware/frontend-config": "^0.0.23",
-    "@meddleware/ui": "^0.1.51",
+    "@meddleware/chain-payments-client": "0.0.5",
+    "@meddleware/design-tokens": "^0.1.19",
+    "@meddleware/frontend-config": "^0.0.24",
+    "@meddleware/ui": "^0.1.52",
     "@mysten/sui": "^3.1.1",
     "@playwright/test": "~1.66.0",
     "@types/node": "~26.6.5",

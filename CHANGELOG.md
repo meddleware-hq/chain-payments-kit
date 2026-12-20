@@ -1,6 +1,11 @@
 # Changelog
 
-## [Unreleased]
+## [0.0.7] - 2026-12-20
+
+### Changed
+
+- Platform packages moved to their latest releases: `@meddleware/chain-payments-client` 0.0.5, `@meddleware/ui` 0.1.52, `@meddleware/design-tokens` 0.1.19, `@meddleware/frontend-config` 0.0.24.
+- The browser-test workflow is read from `meddleware-hq/web-foundation` (the foundation packages moved into that one repository).
 
 ## [0.0.6] - 2026-12-19
 
